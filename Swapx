@@ -1,0 +1,7 @@
+git inti
+git add .
+git commit -m 'Inital SwapX commit'
+git branch -M main
+git remote add origin
+https://github.com/amanvishwakarma001/swapx.git
+git push -u origin main
